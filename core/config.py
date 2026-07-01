@@ -23,10 +23,10 @@ class Settings:
         self.cache_index_name = os.getenv("CACHE_INDEX_NAME", "video_chat_rag_cache")
         # 한국어 임베딩 모델 (HuggingFace)
         self.embedding_model_name = os.getenv("EMBEDDING_MODEL_NAME", "jhgan/ko-sbert-nli")
-        # profanity 등 일반 용도 모델 (있으면 사용)
-        self.openai_model_name = os.getenv("OPENAI_MODEL_NAME", "gpt-5.4-nano")
-        # RAG 답변 생성 전용 모델
-        self.rag_openai_model_name = os.getenv("RAG_OPENAI_MODEL_NAME", "gpt-5.4-mini")
+        # 일반 용도 텍스트 모델 (저렴한 tier)
+        self.openai_model_name = os.getenv("OPENAI_MODEL_NAME", "gpt-4.1-nano")
+        # RAG 답변 생성 전용 모델 (상위 tier)
+        self.rag_openai_model_name = os.getenv("RAG_OPENAI_MODEL_NAME", "gpt-4.1-mini")
 
     # 필수 키가 비어있으면 즉시 에러 — 부팅 시점에 호출
     def require(self, *keys: str) -> None:
