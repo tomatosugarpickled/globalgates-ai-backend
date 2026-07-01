@@ -1,0 +1,6 @@
+{
+  "memberId": 1,
+  "excludeIds": [3, 4],
+  "topK": 5
+}
+

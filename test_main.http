@@ -1,0 +1,33 @@
+# Test your FastAPI endpoints
+
+GET http://127.0.0.1:8000/
+Accept: application/json
+
+###
+
+GET http://127.0.0.1:8000/hello/User
+Accept: application/json
+
+###
+
+POST http://127.0.0.1:8000/api/ai/category/predict
+Content-Type: application/json
+
+{
+  "postTitle": "베트남 수출 절차 안내",
+  "postContent": "원산지 증명서와 통관 서류 준비 방법을 정리했습니다.",
+  "postTag": "수출,통관,FTA"
+}
+
+###
+
+POST http://127.0.0.1:8000/api/ai/category/predict
+Content-Type: application/json
+
+{
+  "postTitle": "",
+  "postContent": "",
+  "postTag": ""
+}
+
+###

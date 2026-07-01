@@ -1,0 +1,21 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.idea/
+*.log
+
+# Local artifacts
+globalgates_category_model.pkl
+globalgates_category_encoder.pkl
+models/
+rag_storage/
+rag_output/
+
+# Notebook/runtime leftovers
+.ipynb_checkpoints/
+
